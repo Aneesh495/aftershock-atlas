@@ -24,7 +24,7 @@ jobs:
         with:
           version: '0.9.8'
           enable-cache: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: '24'
       - run: make bootstrap data
